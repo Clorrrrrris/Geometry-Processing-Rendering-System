@@ -1,4 +1,3 @@
-# Cloris Liu 261010926
 import trimesh
 import numpy as np
 from pathlib import Path

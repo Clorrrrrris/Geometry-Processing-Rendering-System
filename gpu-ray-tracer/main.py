@@ -1,4 +1,3 @@
-# Cloris Liu 261010926
 import parser
 import argparse
 import matplotlib

@@ -8,7 +8,7 @@ class MeshSimplificationApp(QWidget):
 
     def __init__(self):
         super().__init__()
-        self.setWindowTitle("Mesh Simplification - COMP557F25A3 - Cloris Liu - 261010926")
+        self.setWindowTitle("Mesh Simplification Viewer")
 
         main_layout = QHBoxLayout()
 

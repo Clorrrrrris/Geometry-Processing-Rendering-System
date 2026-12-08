@@ -1,4 +1,3 @@
-# Cloris Liu 261010926
 import numpy as np
 from pyglm import glm
 

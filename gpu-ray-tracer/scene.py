@@ -1,4 +1,3 @@
-# Cloris Liu 261010926
 import geometry as geom
 from helperclasses import Ray, Intersection
 from camera import Camera

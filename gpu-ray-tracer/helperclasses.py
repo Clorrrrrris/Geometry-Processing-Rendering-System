@@ -1,4 +1,3 @@
-# Cloris Liu 261010926
 import taichi as ti
 import taichi.math as tm
 

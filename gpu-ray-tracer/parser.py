@@ -1,4 +1,3 @@
-# Cloris Liu 261010926
 import json5 as json
 import helperclasses as hc
 from camera import Camera

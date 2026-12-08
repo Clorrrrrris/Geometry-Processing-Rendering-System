@@ -1,4 +1,3 @@
-# Cloris Liu 261010926
 from helperclasses import Ray
 import taichi as ti
 from pyglm import glm
